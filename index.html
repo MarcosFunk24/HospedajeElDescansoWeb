@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospedaje El Descanso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Hospedaje El Descanso, inicio">
+            <span class="brand-mark" aria-hidden="true">E</span>
+            <span>El Descanso</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="#galeria">Galeria</a>
+            <a href="#hotel">Hotel</a>
+            <a href="#restaurante">Restaurante</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <form class="search-form" role="search" action="#" method="get">
+            <label class="visually-hidden" for="site-search">Buscar en el sitio</label>
+            <input id="site-search" type="search" name="q" placeholder="Buscar...">
+            <button type="submit" aria-label="Buscar">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 4.5 4.5"></path>
+                </svg>
+            </button>
+        </form>
+        <p class="visually-hidden" id="site-search-status" role="status" aria-live="polite"></p>
+    </header>
+    
+<main>
+    <section class="hero-carousel" aria-label="Galería del hotel">
+        <article class="carousel-slide is-active" aria-hidden="false">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Piscina y jardines del hotel">
+            <div class="slide-content">
+                <p>Hospedaje El Descanso</p>
+                <h1>Un lugar para desconectar</h1>
+                <a href="#hotel">Conoce nuestro hotel</a>
+            </div>
+        </article>
+
+        <article class="carousel-slide" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Área de piscina rodeada de vegetación">
+            <div class="slide-content">
+                <p>Naturaleza y descanso</p>
+                <h2>Respira, estás de vacaciones</h2>
+                <a href="#galeria">Explora la galería</a>
+            </div>
+        </article>
+
+        <article class="carousel-slide" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Hotel iluminado al atardecer">
+            <div class="slide-content">
+                <p>Tu próxima escapada</p>
+                <h2>Bienvenido a tu refugio</h2>
+                <a href="#contacto">Planifica tu visita</a>
+            </div>
+        </article>
+
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Imagen anterior">‹</button>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Imagen siguiente">›</button>
+
+        <div class="carousel-indicators" aria-label="Seleccionar imagen">
+            <button class="is-active" type="button" aria-label="Mostrar imagen 1" aria-current="true"></button>
+            <button type="button" aria-label="Mostrar imagen 2"></button>
+            <button type="button" aria-label="Mostrar imagen 3"></button>
+        </div>
+    </section>
+
+    <section class="rooms-section" id="hotel" aria-labelledby="rooms-title">
+        <div class="rooms-heading">
+            <p class="section-eyebrow">Hospedaje El Descanso</p>
+            <h2 id="rooms-title">Encuentra tu habitación</h2>
+            <p>Conoce nuestras opciones y elige la que mejor se adapte a tu estadía.</p>
+        </div>
+
+        <form class="room-search" role="search">
+            <label class="room-search-label" for="room-search-input">Buscar habitación</label>
+            <input id="room-search-input" type="search" placeholder="Escribe el nombre o tipo...">
+
+            <fieldset>
+                <legend>Filtrar por tipo</legend>
+                <label><input type="checkbox" name="room-type" value="doble"> Doble</label>
+                <label><input type="checkbox" name="room-type" value="matrimonial"> Matrimonial</label>
+                <label><input type="checkbox" name="room-type" value="familiar"> Familiar</label>
+            </fieldset>
+        </form>
+
+        <div class="rooms-grid" id="galeria">
+            <article class="room-card" data-room-type="doble">
+                <div class="room-gallery" aria-label="Galería de habitación doble">
+                    <img class="room-main-image" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Cama de habitación doble">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Interior acogedor de la habitación">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Detalles de la habitación doble">
+                </div>
+                <div class="room-details">
+                    <h3>Habitación doble</h3>
+                    <p>Un espacio cómodo y acogedor para descansar.</p>
+                    <button class="room-select" type="button" aria-pressed="false" data-room="Habitación doble">Elegir habitación</button>
+                </div>
+            </article>
+
+            <article class="room-card" data-room-type="matrimonial">
+                <div class="room-gallery" aria-label="Galería de habitación matrimonial">
+                    <img class="room-main-image" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Cama matrimonial preparada">
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Vista del interior de la habitación">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Detalles decorativos de la habitación">
+                </div>
+                <div class="room-details">
+                    <h3>Habitación matrimonial</h3>
+                    <p>Un ambiente tranquilo para una estadía relajante.</p>
+                    <button class="room-select" type="button" aria-pressed="false" data-room="Habitación matrimonial">Elegir habitación</button>
+                </div>
+            </article>
+
+            <article class="room-card" data-room-type="familiar">
+                <div class="room-gallery" aria-label="Galería de suite familiar">
+                    <img class="room-main-image" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Habitación amplia con varias camas">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Rincón de descanso de la suite">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Detalles interiores de la suite">
+                </div>
+                <div class="room-details">
+                    <h3>Suite familiar</h3>
+                    <p>Más espacio para compartir momentos en familia.</p>
+                    <button class="room-select" type="button" aria-pressed="false" data-room="Suite familiar">Elegir habitación</button>
+                </div>
+            </article>
+        </div>
+
+        <p class="room-selection-message" role="status" aria-live="polite"></p>
+        <p class="no-room-results" role="status" hidden>
+            No encontramos habitaciones con esos filtros.
+        </p>
+    </section>
+
+    <section class="restaurant-section" id="restaurante" aria-labelledby="restaurant-title">
+        <div class="restaurant-intro">
+            <div class="restaurant-copy">
+                <p class="restaurant-eyebrow">Sabores para disfrutar</p>
+                <h2 id="restaurant-title">El restaurante de El Descanso</h2>
+                <p>
+                    Comparte una buena comida en un ambiente acogedor. Te esperamos
+                    desde el desayuno hasta la cena, con minutas disponibles a toda hora
+                    y bebidas frías para acompañar.
+                </p>
+            </div>
+
+            <div class="restaurant-gallery" aria-label="Imágenes del restaurante">
+                <img class="restaurant-main-image"
+                     src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                     alt="Mesa preparada en un restaurante acogedor">
+                <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&amp;fit=crop&amp;w=600&amp;q=80"
+                     alt="Desayuno servido en la mesa">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=600&amp;q=80"
+                     alt="Bebidas refrescantes">
+            </div>
+        </div>
+
+        <div class="restaurant-offerings">
+            <article class="restaurant-item">
+                <button class="restaurant-card-toggle" type="button" aria-expanded="false" aria-controls="menu-desayunos">
+                    <span class="restaurant-item-number">01</span>
+                    <span class="restaurant-item-title">Desayunos</span>
+                    <span class="restaurant-item-description">Empieza el día con algo rico y recién preparado.</span>
+                    <span class="restaurant-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="restaurant-submenu" id="menu-desayunos" hidden>
+                    <div class="menu-options">
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Desayuno servido con fruta">
+                            <div><h4>Desayuno de campo</h4><p>Una combinación sabrosa para empezar el día.</p></div>
+                        </article>
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Tostadas para el desayuno">
+                            <div><h4>Tostadas y mermelada</h4><p>Una opción sencilla para acompañar con café o té.</p></div>
+                        </article>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-item">
+                <button class="restaurant-card-toggle" type="button" aria-expanded="false" aria-controls="menu-almuerzos">
+                    <span class="restaurant-item-number">02</span>
+                    <span class="restaurant-item-title">Almuerzos</span>
+                    <span class="restaurant-item-description">Una pausa sabrosa para disfrutar durante el día.</span>
+                    <span class="restaurant-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="restaurant-submenu" id="menu-almuerzos" hidden>
+                    <div class="menu-options">
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Plato fresco para el almuerzo">
+                            <div><h4>Plato del día</h4><p>Una preparación casera acompañada de guarnición.</p></div>
+                        </article>
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Ensalada fresca">
+                            <div><h4>Ensalada fresca</h4><p>Una alternativa liviana con ingredientes frescos.</p></div>
+                        </article>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-item">
+                <button class="restaurant-card-toggle" type="button" aria-expanded="false" aria-controls="menu-cenas">
+                    <span class="restaurant-item-number">03</span>
+                    <span class="restaurant-item-title">Cenas</span>
+                    <span class="restaurant-item-description">Termina el día compartiendo una comida.</span>
+                    <span class="restaurant-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="restaurant-submenu" id="menu-cenas" hidden>
+                    <div class="menu-options">
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Comida caliente servida">
+                            <div><h4>Cena casera</h4><p>Un plato caliente para terminar el día.</p></div>
+                        </article>
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Sopa servida en tazón">
+                            <div><h4>Sopa del día</h4><p>Calidez y sabor en cada cucharada.</p></div>
+                        </article>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-item restaurant-item-highlight">
+                <button class="restaurant-card-toggle" type="button" aria-expanded="false" aria-controls="menu-minutas">
+                    <span class="restaurant-item-number">04</span>
+                    <span class="restaurant-item-title">Minutas a toda hora</span>
+                    <span class="restaurant-item-description">Opciones prácticas durante todo el día.</span>
+                    <span class="restaurant-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="restaurant-submenu" id="menu-minutas" hidden>
+                    <div class="menu-options">
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Sándwich preparado">
+                            <div><h4>Sándwich caliente</h4><p>Pan tostado con un relleno sabroso.</p></div>
+                        </article>
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Hamburguesa servida">
+                            <div><h4>Hamburguesa clásica</h4><p>Una minuta contundente para cualquier momento.</p></div>
+                        </article>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-item">
+                <button class="restaurant-card-toggle" type="button" aria-expanded="false" aria-controls="menu-bebidas">
+                    <span class="restaurant-item-number">05</span>
+                    <span class="restaurant-item-title">Bebidas frías</span>
+                    <span class="restaurant-item-description">Algo refrescante para acompañar tu comida.</span>
+                    <span class="restaurant-toggle-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="restaurant-submenu" id="menu-bebidas" hidden>
+                    <div class="menu-options">
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Bebidas frías servidas con hielo">
+                            <div><h4>Jugo natural</h4><p>Una bebida frutal para disfrutar bien fría.</p></div>
+                        </article>
+                        <article class="menu-option">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&amp;fit=crop&amp;w=500&amp;q=75" alt="Bebida refrescante con hielo">
+                            <div><h4>Limonada fría</h4><p>Una alternativa cítrica y refrescante.</p></div>
+                        </article>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contacto">
+        <div class="footer-whatsapp">
+            <div>
+                <p class="footer-eyebrow">Estamos para ayudarte</p>
+                <h2>¿Tienes alguna consulta?</h2>
+                <p>Escríbenos por WhatsApp y te responderemos.</p>
+            </div>
+            <a class="whatsapp-link" href="https://wa.me/595982392929" target="_blank" rel="noopener noreferrer">
+                Escribir por WhatsApp · +595 982 392 929
+            </a>
+        </div>
+
+        <div class="footer-main">
+            <section class="footer-column">
+                <a class="footer-brand" href="#" aria-label="El Descanso, inicio">
+                    <span class="brand-mark" aria-hidden="true">E</span>
+                    <span>El Descanso</span>
+                </a>
+                <h2>Sobre nosotros</h2>
+                <p>Un hospedaje pensado para ofrecer descanso, comodidad y una atención cercana durante tu estadía.</p>
+            </section>
+
+            <section class="footer-column">
+                <h2>Nuestros valores</h2>
+                <h3>Misión</h3>
+                <p>Brindar una estadía acogedora y memorable, cuidando cada detalle.</p>
+                <h3>Trabajo en equipo</h3>
+                <p>Colaboramos para recibirte con calidez y ayudarte durante tu visita.</p>
+                <a href="mailto:hospedajeeldescanso@gmail.com?subject=Trabaja%20con%20nosotros">
+                    Trabaja con nosotros
+                </a>
+            </section>
+
+            <section class="footer-column">
+                <h2>Información</h2>
+                <a href="#galeria">Galería</a>
+                <a href="#hotel">Habitaciones</a>
+                <a href="#restaurante">Restaurante</a>
+                <a href="mailto:hospedajeeldescanso@gmail.com">hospedajeeldescanso@gmail.com</a>
+            </section>
+
+            <section class="footer-column footer-map">
+                <h2>Ubicación</h2>
+                <div class="map-placeholder" role="img" aria-label="Espacio reservado para el mapa del hospedaje">
+                    <span class="map-pin" aria-hidden="true">●</span>
+                    <strong>Mapa del hospedaje</strong>
+                    <span>Ubicación pendiente de configurar</span>
+                </div>
+                <p class="map-note">Añade aquí la dirección o el enlace de Google Maps.</p>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© Hospedaje El Descanso. Todos los derechos reservados.</p>
+            <a href="#">Volver arriba ↑</a>
+        </div>
+    </footer>
+<script src="app.js" defer></script>
+</body>
+</html>
