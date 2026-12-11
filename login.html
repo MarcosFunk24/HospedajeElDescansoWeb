@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#26352d">
+    <title>Iniciar sesión | Hospedaje El Descanso</title>
+    <link rel="stylesheet" href="login.css">
+    <script src="login.js" defer></script>
+</head>
+<body>
+    <main class="auth-page">
+        <section class="welcome-panel" aria-label="Hospedaje El Descanso">
+            <a class="welcome-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">E</span>
+                <span>El Descanso</span>
+            </a>
+            <div class="welcome-copy">
+                <p class="eyebrow">Tu próxima pausa comienza aquí</p>
+                <h1>Un lugar para volver a ti.</h1>
+                <p>Descansa, disfruta y deja que nosotros cuidemos los detalles.</p>
+            </div>
+            <p class="welcome-note">Hospedaje El Descanso <span aria-hidden="true">·</span> Hospitalidad que se siente</p>
+        </section>
+
+        <section class="form-panel" aria-labelledby="auth-heading">
+            <a class="back-link" href="index.html">
+                <span aria-hidden="true">←</span> Volver al sitio
+            </a>
+
+            <div class="auth-card">
+                <div class="form-heading">
+                    <p class="eyebrow">Hospedaje El Descanso</p>
+                    <h2 id="auth-heading">Tu estadía, a tu manera.</h2>
+                    <p>Ingresa a tu cuenta o crea una nueva para continuar.</p>
+                </div>
+
+                <div class="auth-tabs" role="tablist" aria-label="Acceso o registro">
+                    <button class="auth-tab is-active" id="login-tab" type="button" role="tab"
+                            aria-selected="true" aria-controls="login-panel" tabindex="0">
+                        Iniciar sesión
+                    </button>
+                    <button class="auth-tab" id="register-tab" type="button" role="tab"
+                            aria-selected="false" aria-controls="register-panel" tabindex="-1">
+                        Crear cuenta
+                    </button>
+                </div>
+
+                <section class="auth-panel" id="login-panel" role="tabpanel"
+                         aria-labelledby="login-tab" tabindex="0">
+                    <form class="auth-form" id="login-form" novalidate>
+                        <label class="field-label" for="login-email">Correo electrónico</label>
+                        <input class="text-field" id="login-email" name="email" type="email"
+                               placeholder="nombre@correo.com" autocomplete="email" required>
+
+                        <div class="label-row">
+                            <label class="field-label" for="login-password">Contraseña</label>
+                            <a class="quiet-link" href="mailto:hospedajeeldescanso@gmail.com?subject=Recuperar%20acceso">
+                                ¿Olvidaste tu contraseña?
+                            </a>
+                        </div>
+                        <div class="password-field">
+                            <input class="text-field" id="login-password" name="password" type="password"
+                                   placeholder="Ingresa tu contraseña" autocomplete="current-password"
+                                   minlength="8" required>
+                            <button class="password-toggle" type="button" data-password-toggle="login-password"
+                                    aria-label="Mostrar contraseña">Ver</button>
+                        </div>
+
+                        <label class="check-row" for="remember-me">
+                            <input id="remember-me" name="remember" type="checkbox">
+                            <span>Recordarme en este dispositivo</span>
+                        </label>
+
+                        <button class="submit-button" type="submit">
+                            <span>Iniciar sesión</span><span aria-hidden="true">→</span>
+                        </button>
+                    </form>
+                </section>
+
+                <section class="auth-panel" id="register-panel" role="tabpanel"
+                         aria-labelledby="register-tab" tabindex="0" hidden>
+                    <form class="auth-form" id="register-form" novalidate>
+                        <label class="field-label" for="register-name">Nombre completo</label>
+                        <input class="text-field" id="register-name" name="name" type="text"
+                               placeholder="¿Cómo te llamas?" autocomplete="name" minlength="2" required>
+
+                        <label class="field-label" for="register-email">Correo electrónico</label>
+                        <input class="text-field" id="register-email" name="email" type="email"
+                               placeholder="nombre@correo.com" autocomplete="email" required>
+
+                        <label class="field-label" for="register-password">Crea una contraseña</label>
+                        <div class="password-field">
+                            <input class="text-field" id="register-password" name="password" type="password"
+                                   placeholder="Al menos 8 caracteres" autocomplete="new-password"
+                                   minlength="8" required>
+                            <button class="password-toggle" type="button" data-password-toggle="register-password"
+                                    aria-label="Mostrar contraseña">Ver</button>
+                        </div>
+                        <div class="password-strength" aria-live="polite">
+                            <span class="strength-track"><span class="strength-fill"></span></span>
+                            <span class="strength-label">Usa al menos 8 caracteres.</span>
+                        </div>
+
+                        <label class="field-label" for="register-confirm">Confirma tu contraseña</label>
+                        <div class="password-field">
+                            <input class="text-field" id="register-confirm" name="confirm-password" type="password"
+                                   placeholder="Escríbela nuevamente" autocomplete="new-password"
+                                   minlength="8" aria-describedby="password-match-error" required>
+                            <button class="password-toggle" type="button" data-password-toggle="register-confirm"
+                                    aria-label="Mostrar contraseña">Ver</button>
+                        </div>
+                        <p class="field-error" id="password-match-error" hidden>
+                            Las contraseñas no coinciden. Verifica e inténtalo de nuevo.
+                        </p>
+
+                        <label class="check-row terms-row" for="accept-terms">
+                            <input id="accept-terms" name="terms" type="checkbox" required>
+                            <span>Acepto que mis datos se utilicen para gestionar mi cuenta.</span>
+                        </label>
+
+                        <button class="submit-button" type="submit">
+                            <span>Crear mi cuenta</span><span aria-hidden="true">→</span>
+                        </button>
+                    </form>
+                </section>
+
+                <p class="form-message" id="form-message" role="status" aria-live="polite" hidden></p>
+                <p class="security-note">
+                    <span aria-hidden="true">✦</span>
+                    Tus datos no se guardan desde esta demostración.
+                </p>
+            </div>
+
+            <p class="panel-footer">¿Necesitas ayuda? <a href="https://wa.me/595982392929">Contáctanos por WhatsApp</a></p>
+        </section>
+    </main>
+</body>
+</html>
